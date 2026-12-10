@@ -1,0 +1,22 @@
+{
+  "name": "week05-arrays-and-array-methods",
+  "version": "1.0.0",
+  "description": "Week 5 Day 1 - Kigali Market Data: arrays and array methods",
+  "main": "day1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node day1.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kersy-merissa/week05-arrays-and-array-methods.git"
+  },
+  "keywords": [],
+  "author": "Merissa",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/kersy-merissa/week05-arrays-and-array-methods/issues"
+  },
+  "homepage": "https://github.com/kersy-merissa/week05-arrays-and-array-methods#readme"
+}
