@@ -1,4 +1,3 @@
-# Week 05 - Arrays & Array Methods
 # Week 05 · Day 1 — Arrays & Array Methods
 
 Classwork for **Advanced Frontend Web Development**, Week 5 (Modern JavaScript & Asynchronous Programming), Day 1: Arrays & Array Methods.
